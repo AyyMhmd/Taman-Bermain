@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123140:jetbrains.mps.baseLanguage.structure.ConstructorDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123159:jetbrains.mps.baseLanguage.structure.IfStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
+  <root>
+    <file name="ConstraintsAspectDescriptor.java">
+      <unit at="15,0,36,0" name="NewLanguage.constraints.ConstraintsAspectDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:3eca5eef-30e9-4308-b61e-aa95d1bdabc5(NewLanguage.constraints)/1428349929297093375">
+    <file name="Wahana_Constraints.java">
+      <node id="1428349929297093375" at="18,80,19,43" concept="8" />
+      <node id="1428349929297093615" at="19,43,20,32" concept="1" />
+      <node id="1428349929297132777" at="20,32,21,35" concept="1" />
+      <node id="1428349929297093615" at="25,55,26,62" concept="8" />
+      <node id="1428349929297093615" at="29,109,30,100" concept="4" />
+      <node id="1428349929297093615" at="31,53,32,152" concept="1" />
+      <node id="1428349929297093615" at="33,7,34,20" concept="5" />
+      <node id="1428349929297096438" at="36,82,37,56" concept="5" />
+      <node id="1428349929297132777" at="41,58,42,65" concept="8" />
+      <node id="1428349929297132777" at="45,109,46,100" concept="4" />
+      <node id="1428349929297132777" at="47,53,48,152" concept="1" />
+      <node id="1428349929297132777" at="49,7,50,20" concept="5" />
+      <node id="1428349929297133381" at="52,82,53,57" concept="5" />
+      <node id="1428349929297093375" at="58,0,59,0" concept="6" trace="Wahana$KG" />
+      <node id="1428349929297093375" at="62,0,63,0" concept="6" trace="durasi$buB5" />
+      <node id="1428349929297093375" at="63,0,64,0" concept="6" trace="kapasitas$bu77" />
+      <node id="1428349929297093615" at="25,0,28,0" concept="0" trace="Durasi_PD#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
+      <node id="1428349929297093615" at="30,100,33,7" concept="2" />
+      <node id="1428349929297093615" at="36,0,39,0" concept="7" trace="staticValidateProperty#(Lorg/jetbrains/mps/openapi/model/SNode;I)Z" />
+      <node id="1428349929297132777" at="41,0,44,0" concept="0" trace="Kapasitas_PD#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
+      <node id="1428349929297132777" at="46,100,49,7" concept="2" />
+      <node id="1428349929297132777" at="52,0,55,0" concept="7" trace="staticValidateProperty#(Lorg/jetbrains/mps/openapi/model/SNode;I)Z" />
+      <node id="1428349929297093375" at="18,0,23,0" concept="0" trace="Wahana_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
+      <node id="1428349929297093615" at="28,0,36,0" concept="3" trace="validateValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/Object;Ljetbrains/mps/smodel/runtime/CheckingNodeContext;)Z" />
+      <node id="1428349929297132777" at="44,0,52,0" concept="3" trace="validateValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/Object;Ljetbrains/mps/smodel/runtime/CheckingNodeContext;)Z" />
+      <scope id="1428349929297093615" at="25,55,26,62" />
+      <scope id="1428349929297093615" at="31,53,32,152" />
+      <scope id="1428349929297093922" at="36,82,37,56" />
+      <scope id="1428349929297132777" at="41,58,42,65" />
+      <scope id="1428349929297132777" at="47,53,48,152" />
+      <scope id="1428349929297133020" at="52,82,53,57" />
+      <scope id="1428349929297093375" at="18,80,21,35" />
+      <scope id="1428349929297093615" at="25,0,28,0">
+        <var name="container" id="1428349929297093615" />
+      </scope>
+      <scope id="1428349929297093615" at="36,0,39,0">
+        <var name="node" id="1428349929297093615" />
+        <var name="propertyValue" id="1428349929297093615" />
+      </scope>
+      <scope id="1428349929297132777" at="41,0,44,0">
+        <var name="container" id="1428349929297132777" />
+      </scope>
+      <scope id="1428349929297132777" at="52,0,55,0">
+        <var name="node" id="1428349929297132777" />
+        <var name="propertyValue" id="1428349929297132777" />
+      </scope>
+      <scope id="1428349929297093375" at="18,0,23,0">
+        <var name="initContext" id="1428349929297093375" />
+      </scope>
+      <scope id="1428349929297093615" at="29,109,34,20">
+        <var name="result" id="1428349929297093615" />
+      </scope>
+      <scope id="1428349929297132777" at="45,109,50,20">
+        <var name="result" id="1428349929297132777" />
+      </scope>
+      <scope id="1428349929297093615" at="28,0,36,0">
+        <var name="checkingNodeContext" id="1428349929297093615" />
+        <var name="node" id="1428349929297093615" />
+        <var name="propertyValue" id="1428349929297093615" />
+      </scope>
+      <scope id="1428349929297132777" at="44,0,52,0">
+        <var name="checkingNodeContext" id="1428349929297132777" />
+        <var name="node" id="1428349929297132777" />
+        <var name="propertyValue" id="1428349929297132777" />
+      </scope>
+      <unit id="1428349929297093375" at="57,0,60,0" name="NewLanguage.constraints.Wahana_Constraints$CONCEPTS" />
+      <unit id="1428349929297093375" at="61,0,65,0" name="NewLanguage.constraints.Wahana_Constraints$PROPS" />
+      <unit id="1428349929297093615" at="24,0,40,0" name="NewLanguage.constraints.Wahana_Constraints$Durasi_PD" />
+      <unit id="1428349929297132777" at="40,0,56,0" name="NewLanguage.constraints.Wahana_Constraints$Kapasitas_PD" />
+      <unit id="1428349929297093375" at="17,0,66,0" name="NewLanguage.constraints.Wahana_Constraints" />
+    </file>
+  </root>
+  <root nodeRef="r:3eca5eef-30e9-4308-b61e-aa95d1bdabc5(NewLanguage.constraints)/1428349929297162483">
+    <file name="Restoran_Constraints.java">
+      <node id="1428349929297162483" at="18,82,19,45" concept="8" />
+      <node id="1428349929297163393" at="19,45,20,35" concept="1" />
+      <node id="1428349929297163393" at="24,58,25,65" concept="8" />
+      <node id="1428349929297163393" at="28,109,29,100" concept="4" />
+      <node id="1428349929297163393" at="30,53,31,152" concept="1" />
+      <node id="1428349929297163393" at="32,7,33,20" concept="5" />
+      <node id="1428349929297164001" at="35,82,36,56" concept="5" />
+      <node id="1428349929297162483" at="41,0,42,0" concept="6" trace="Restoran$LE" />
+      <node id="1428349929297162483" at="45,0,46,0" concept="6" trace="kapasitas$bu77" />
+      <node id="1428349929297163393" at="24,0,27,0" concept="0" trace="Kapasitas_PD#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
+      <node id="1428349929297163393" at="29,100,32,7" concept="2" />
+      <node id="1428349929297163393" at="35,0,38,0" concept="7" trace="staticValidateProperty#(Lorg/jetbrains/mps/openapi/model/SNode;I)Z" />
+      <node id="1428349929297162483" at="18,0,22,0" concept="0" trace="Restoran_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
+      <node id="1428349929297163393" at="27,0,35,0" concept="3" trace="validateValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/Object;Ljetbrains/mps/smodel/runtime/CheckingNodeContext;)Z" />
+      <scope id="1428349929297163393" at="24,58,25,65" />
+      <scope id="1428349929297163393" at="30,53,31,152" />
+      <scope id="1428349929297163636" at="35,82,36,56" />
+      <scope id="1428349929297162483" at="18,82,20,35" />
+      <scope id="1428349929297163393" at="24,0,27,0">
+        <var name="container" id="1428349929297163393" />
+      </scope>
+      <scope id="1428349929297163393" at="35,0,38,0">
+        <var name="node" id="1428349929297163393" />
+        <var name="propertyValue" id="1428349929297163393" />
+      </scope>
+      <scope id="1428349929297162483" at="18,0,22,0">
+        <var name="initContext" id="1428349929297162483" />
+      </scope>
+      <scope id="1428349929297163393" at="28,109,33,20">
+        <var name="result" id="1428349929297163393" />
+      </scope>
+      <scope id="1428349929297163393" at="27,0,35,0">
+        <var name="checkingNodeContext" id="1428349929297163393" />
+        <var name="node" id="1428349929297163393" />
+        <var name="propertyValue" id="1428349929297163393" />
+      </scope>
+      <unit id="1428349929297162483" at="40,0,43,0" name="NewLanguage.constraints.Restoran_Constraints$CONCEPTS" />
+      <unit id="1428349929297162483" at="44,0,47,0" name="NewLanguage.constraints.Restoran_Constraints$PROPS" />
+      <unit id="1428349929297163393" at="23,0,39,0" name="NewLanguage.constraints.Restoran_Constraints$Kapasitas_PD" />
+      <unit id="1428349929297162483" at="17,0,48,0" name="NewLanguage.constraints.Restoran_Constraints" />
+    </file>
+  </root>
+  <root nodeRef="r:3eca5eef-30e9-4308-b61e-aa95d1bdabc5(NewLanguage.constraints)/1428349929297190648">
+    <file name="Toko_Constraints.java">
+      <node id="1428349929297190648" at="18,78,19,41" concept="8" />
+      <node id="1428349929297190650" at="19,41,20,35" concept="1" />
+      <node id="1428349929297190650" at="24,58,25,65" concept="8" />
+      <node id="1428349929297190650" at="28,109,29,100" concept="4" />
+      <node id="1428349929297190650" at="30,53,31,152" concept="1" />
+      <node id="1428349929297190650" at="32,7,33,20" concept="5" />
+      <node id="1428349929297191118" at="35,82,36,31" concept="5" />
+      <node id="1428349929297190648" at="41,0,42,0" concept="6" trace="Toko$M9" />
+      <node id="1428349929297190648" at="45,0,46,0" concept="6" trace="kapasitas$bu77" />
+      <node id="1428349929297190650" at="24,0,27,0" concept="0" trace="Kapasitas_PD#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
+      <node id="1428349929297190650" at="29,100,32,7" concept="2" />
+      <node id="1428349929297190650" at="35,0,38,0" concept="7" trace="staticValidateProperty#(Lorg/jetbrains/mps/openapi/model/SNode;I)Z" />
+      <node id="1428349929297190648" at="18,0,22,0" concept="0" trace="Toko_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
+      <node id="1428349929297190650" at="27,0,35,0" concept="3" trace="validateValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/Object;Ljetbrains/mps/smodel/runtime/CheckingNodeContext;)Z" />
+      <scope id="1428349929297190650" at="24,58,25,65" />
+      <scope id="1428349929297190650" at="30,53,31,152" />
+      <scope id="1428349929297190748" at="35,82,36,31" />
+      <scope id="1428349929297190648" at="18,78,20,35" />
+      <scope id="1428349929297190650" at="24,0,27,0">
+        <var name="container" id="1428349929297190650" />
+      </scope>
+      <scope id="1428349929297190650" at="35,0,38,0">
+        <var name="node" id="1428349929297190650" />
+        <var name="propertyValue" id="1428349929297190650" />
+      </scope>
+      <scope id="1428349929297190648" at="18,0,22,0">
+        <var name="initContext" id="1428349929297190648" />
+      </scope>
+      <scope id="1428349929297190650" at="28,109,33,20">
+        <var name="result" id="1428349929297190650" />
+      </scope>
+      <scope id="1428349929297190650" at="27,0,35,0">
+        <var name="checkingNodeContext" id="1428349929297190650" />
+        <var name="node" id="1428349929297190650" />
+        <var name="propertyValue" id="1428349929297190650" />
+      </scope>
+      <unit id="1428349929297190648" at="40,0,43,0" name="NewLanguage.constraints.Toko_Constraints$CONCEPTS" />
+      <unit id="1428349929297190648" at="44,0,47,0" name="NewLanguage.constraints.Toko_Constraints$PROPS" />
+      <unit id="1428349929297190650" at="23,0,39,0" name="NewLanguage.constraints.Toko_Constraints$Kapasitas_PD" />
+      <unit id="1428349929297190648" at="17,0,48,0" name="NewLanguage.constraints.Toko_Constraints" />
+    </file>
+  </root>
+</debug-info>
+
